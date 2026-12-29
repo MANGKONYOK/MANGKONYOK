@@ -1,11 +1,6 @@
 <!-- ==================== HERO BANNER (PORTFOLIO-SYNCED) ==================== -->
 <div align="center">
-  <a href="https://application-portfolio-theta.vercel.app">
-    <img src="./assets/hero-banner.svg" width="100%" alt="Kittiphat Noikate (Jade) — MANGKONYOK Cyber & AI Portfolio Banner" />
-  </a>
-
-  <br/>
-
+  
   <!-- Dynamic Typing Tagline -->
   <a href="https://application-portfolio-theta.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=950&color=F43F8E&center=true&vCenter=true&width=760&lines=Red+%26+Blue+Team+%7C+Network+Security+%7C+AppSec+%26+PQC;Applied+AI+%7C+LLM+Guardrails+%7C+Data+Modeling+%26+Agents;Full-Stack+%7C+Linux+Kernel+LKM+%7C+Rust+RTOS+%7C+Prisma+ORM;Web3+%26+Smart+Contracts+%7C+Quantum+R%26D+%7C+Game+Dev" alt="Typing Tagline" />
@@ -32,22 +27,13 @@
 
 ---
 
-<!-- ==================== CYBER TERMINAL & DOMAIN TOPOLOGY ==================== -->
-<div align="center">
-  <a href="https://application-portfolio-theta.vercel.app/#skills">
-    <img src="./assets/command-topology.svg" width="100%" alt="Interactive Cyber Terminal and 8-Domain Network Relation Graph" />
-  </a>
-</div>
-
----
-
-## ⚡ Technical Skills & Arsenal
+## ⚡ Technical Skills
 
 <div align="center">
 
 ### 01 · Programming Languages
 <a href="https://application-portfolio-theta.vercel.app/#skills">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,rust,html,css,js,ts,go,bash,lua,solidity&theme=dark" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,html,css,js,ts,go,bash,lua,solidity&theme=dark" alt="Programming Languages" />
 </a>
 <br/>
 <p align="center">
@@ -58,7 +44,7 @@
 
 <br/>
 
-### 02 · Cybersecurity, AppSec & Systems
+### 02 · Cybersecurity
 <a href="https://application-portfolio-theta.vercel.app/?track=security#skills">
   <img src="https://skillicons.dev/icons?i=kali,linux&theme=dark" alt="Cybersecurity OS" />
 </a>
@@ -91,7 +77,7 @@
 
 <br/>
 
-### 03 · Full-Stack, Backend & Databases
+### 03 · Full-Stack & Databases
 <a href="https://application-portfolio-theta.vercel.app/?track=software#skills">
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,nodejs,express,flask,fastapi,postgres,supabase,redis,prisma,vite,nginx,docker,githubactions&perline=8&theme=dark" alt="Full-Stack, Backend & Databases" />
 </a>
